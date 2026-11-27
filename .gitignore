@@ -1,0 +1,6 @@
+kit/
+bench/
+reviews/
+omo-scratch/
+*.log
+*.tar.gz
